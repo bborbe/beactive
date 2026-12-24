@@ -5,3 +5,7 @@
 
 # compiled binary from `go build` at the repo root — never commit it
 /beactive
+/.dark-factory.lock
+/.dark-factory.log
+/prompts/log
+/specs/log
